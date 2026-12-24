@@ -1,0 +1,28 @@
+:root{--bg:#f4f4f2;--card:#fcfcfb;--ink:#0b0b0b;--muted:#62615d;--line:#dddcd7;--accent:#2a78d6;color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#111110;--card:#1a1a19;--ink:#fff;--muted:#b4b3ac;--line:#33332f;--accent:#3987e5;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif;padding-bottom:calc(80px + env(safe-area-inset-bottom))}
+header,main{max-width:560px;margin:0 auto;padding:0 14px}
+h1{font-size:20px;margin:16px 0 12px}h2{font-size:16px;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:12px}
+label{display:block;font-size:13px;color:var(--muted);margin-bottom:8px}
+input,textarea,select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px;min-height:44px}
+input:not([type=checkbox]),textarea,select{width:100%;margin-top:3px}
+textarea{resize:vertical}
+input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:var(--accent)}
+button{cursor:pointer}button.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+.row{display:flex;gap:8px;align-items:center}.row>*{flex:1;min-width:0}.row>.fix{flex:0 0 auto}
+.muted{color:var(--muted);font-size:13px}
+.check{display:flex;gap:10px;align-items:center;min-height:44px;color:var(--ink);font-size:16px;margin:0}
+.item{display:flex;gap:8px;align-items:center;border-top:1px solid var(--line);padding:6px 0}
+.item span{flex:1;overflow-wrap:anywhere}.done span{text-decoration:line-through;color:var(--muted)}
+nav{position:fixed;bottom:0;left:0;right:0;display:flex;background:var(--card);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+nav button{flex:1;border:0;border-radius:0;min-height:60px;color:var(--muted);font-size:13px}
+nav button[aria-current]{color:var(--accent);font-weight:700}
+.chart{display:flex;gap:2px;align-items:flex-end;height:110px;border-bottom:1px solid var(--line)}
+.chart button{flex:1;height:100%;padding:0;min-height:0;border:0;background:none;display:flex;align-items:flex-end;justify-content:center}
+.chart i{display:block;width:100%;max-width:24px;background:var(--accent);border-radius:4px 4px 0 0}
+.axis{display:flex;gap:2px;font-size:11px;color:var(--muted);text-align:center}.axis span{flex:1}
+table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}td,th{border-top:1px solid var(--line);padding:4px;text-align:right}td:first-child,th:first-child{text-align:left}
+#msg{position:fixed;left:14px;right:14px;bottom:80px;text-align:center;pointer-events:none}
+#msg:not(:empty){background:var(--ink);color:var(--bg);padding:10px;border-radius:10px}
